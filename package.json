@@ -1,0 +1,17 @@
+{
+  "name": "gym-exercises",
+  "version": "1.0.0",
+  "description": "Small Express app that serves its own gym exercise data as JSON and shows it on a page.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}
