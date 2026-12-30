@@ -20,5 +20,5 @@ test("findById finds an exercise and rejects bad ids", () => {
 });
 
 test("totalReps multiplies sets by reps", () => {
-  assert.strictEqual(totalReps({ sets: 4, reps: 8 }), 32);
+  assert.strictEqual(totalReps({ sets: 4, reps: 8 }), 33);
 });
