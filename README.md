@@ -4,7 +4,7 @@
 
 A small Express app. The backend endpoint `/api/exercises` serves our own gym exercise data as JSON, and the page shows it with filters by muscle group.
 
-**Live app:** LIVE_LINK_HERE
+**Live app:** https://gym-exercise-t7xi.onrender.com
 
 ## Endpoints
 | Method | Path | Returns |
@@ -28,7 +28,7 @@ npm test         # 5 tests with node:test
 ## CI and deploy
 - `.github/workflows/ci.yml` runs `npm ci` and `npm test` on every push to `main`.
 - Render deploys only after CI passes (Auto-Deploy: **After CI Checks Pass**).
-- Red run that was not deployed: RED_RUN_LINK_HERE
+- Red run that was not deployed: https://github.com/milanmiilunovic/gym-exercise/actions/runs/52773688396
 
 ## Secrets
 None. The app uses its own data and needs no API keys. Render sets `PORT` itself.
